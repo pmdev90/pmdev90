@@ -111,7 +111,7 @@ React.js, Gatsby, GraphQL, Firebase, Stripe, Highcharts
 
 ## 📬 Contact Me
 
-📧 Email: yourname@email.com  
+📧 Email: dev.priyanka145@gmail.com  
 🌐 Portfolio: https://yourusername.github.io  
 
 ⭐ Thank you for visiting my GitHub profile!
